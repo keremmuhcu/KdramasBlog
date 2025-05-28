@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-inter: Inter, sans-serif;
+
+  --color-primary: #f4eeff;
+  --color-secondary: #dcd6f7;
+  --color-tertiary: #a6b1e1;
+  --color-darky: #424874;
+}
+
+@layer components {
+  .links-container a {
+    @apply hover:text-darky;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
