@@ -35,43 +35,50 @@ const ListPage = () => {
   }
 
   return (
-    <div className="space-y-8">
-      <BlogOrListFilters
-        searchTerm={searchTerm}
-        onSearchChange={handleSearchChange}
-        sortBy={sortBy}
-        onSortChange={handleSortChange}
-        totalResults={listData.totalLists}
-        onClearFilters={clearFilters}
-        placeholder="Liste ara"
-        notFoundMessage="Hiç liste bulunamadı"
+    <>
+      <title>Listeler - kdramalarım</title>
+      <meta
+        name="description"
+        content="En iyi Kore dizileri, romantik yapımlar, gençlik temalı seriler ve daha fazlası bu listelerde! Dizi seçmek artık bu tavsiyelerle çok kolay."
       />
-
-      {isLoading && <LoadingSpinner />}
-
-      {!isLoading && listData.lists.length > 0 && (
-        <ListGrid lists={listData.lists} />
-      )}
-
-      {!isLoading && listData.lists.length === 0 && searchTerm && (
-        <NoSearchResults
-          onClearSearch={clearFilters}
+      <div className="space-y-8">
+        <BlogOrListFilters
           searchTerm={searchTerm}
-          buttonText="Tüm Listeleri Göster"
+          onSearchChange={handleSearchChange}
+          sortBy={sortBy}
+          onSortChange={handleSortChange}
+          totalResults={listData.totalLists}
+          onClearFilters={clearFilters}
+          placeholder="Liste ara"
+          notFoundMessage="Hiç liste bulunamadı"
         />
-      )}
 
-      {!isLoading && listData.totalPages > 1 && (
-        <Pagination
-          currentPage={listData.currentPage} // Veya direkt listData'dan gelen currentPage
-          totalPages={listData.totalPages}
-          totalBlogs={listData.totalLists}
-          onPageChange={handlePageChange}
-          hasPrevPage={listData.hasPrevPage}
-          hasNextPage={listData.hasNextPage}
-        />
-      )}
-    </div>
+        {isLoading && <LoadingSpinner />}
+
+        {!isLoading && listData.lists.length > 0 && (
+          <ListGrid lists={listData.lists} />
+        )}
+
+        {!isLoading && listData.lists.length === 0 && searchTerm && (
+          <NoSearchResults
+            onClearSearch={clearFilters}
+            searchTerm={searchTerm}
+            buttonText="Tüm Listeleri Göster"
+          />
+        )}
+
+        {!isLoading && listData.totalPages > 1 && (
+          <Pagination
+            currentPage={listData.currentPage} // Veya direkt listData'dan gelen currentPage
+            totalPages={listData.totalPages}
+            totalBlogs={listData.totalLists}
+            onPageChange={handlePageChange}
+            hasPrevPage={listData.hasPrevPage}
+            hasNextPage={listData.hasNextPage}
+          />
+        )}
+      </div>
+    </>
   );
 };
 

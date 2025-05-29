@@ -4,7 +4,8 @@ import polaroid from "../../assets/pasta-polaroid.png";
 import { formatDate } from "../../utils/formatDate";
 
 export const data = {
-  title: "Pasta",
+  title: "Pasta | Dizi İncelemesi",
+  dramaTitle: "Pasta",
   slug: "pasta",
   cover: hero,
   date: new Date("2025-05-02T14:30:00"),
@@ -13,8 +14,7 @@ export const data = {
   releaseYear: 2010
 };
 
-<small className="text-gray-700">{formatDate(data.date)} • {data.type}</small>
-# {data.title}
+
 
 <img src={data.cover} className="w-full" alt="cover" />
 

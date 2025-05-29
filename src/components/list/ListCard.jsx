@@ -1,19 +1,9 @@
 // ListCard.jsx
-import { Link } from "react-router"; // React Router kullandığınızı varsayıyorum
+import { Link } from "react-router"; // dom kullanmıyorum. bunu kullan!
 import { formatDate } from "../../utils/formatDate";
 ("../../utils/formatDate");
 
-// Eğer hero bir import ise:
-// import heroPlaceholder from './path/to/your/hero-image.jpg';
-
 const ListCard = ({ list, index }) => {
-  // Tarihi daha okunabilir bir formata çevirelim
-
-  // list.cover'ın geçerli bir URL veya import edilmiş bir resim olduğunu varsayıyoruz.
-  // Eğer list.cover sadece 'hero' string'i ise ve hero'yu import ettiyseniz,
-  // src={heroPlaceholder} gibi bir kullanım gerekebilir.
-  // Verilen data yapısında list.cover = hero olduğu için, hero'nun bir değişken olduğunu varsayıyorum.
-  // Bu örnekte list.cover'ı doğrudan kullanacağım, bunun bir resim URL'si olduğunu düşünerek.
 
   list = list.data;
 
@@ -43,10 +33,6 @@ const ListCard = ({ list, index }) => {
               {formatDate(list.date)}
             </p>
           </div>
-          {/* İsteğe bağlı: Eğer bir özet metin varsa buraya eklenebilir */}
-          {/* <p className="text-gray-700 text-sm mb-4 hidden md:block">
-            Kısa bir açıklama metni buraya gelebilir...
-          </p> */}
         </div>
 
         {/* Sağ Üst: Okuma Süresi */}

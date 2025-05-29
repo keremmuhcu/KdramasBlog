@@ -1,16 +1,14 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { BrowserRouter, createBrowserRouter, RouterProvider } from 'react-router'
+import { createBrowserRouter, RouterProvider } from 'react-router'
 import MainLayout from './layouts/MainLayout'
 import HomePage from './pages/HomePage'
 import BlogPage from './pages/BlogPage'
 import ReviewPage from './pages/ReviewPage'
 import ListPage from './pages/ListPage'
-import SingleBlogPage from './pages/SingleBlogPage'
-import SingleReviewPage from './pages/SingleReviewPage'
-import SingleListPage from './pages/SingleListPage'
 import './index.css'
-import App from './App.jsx'
+import ContentPage from './pages/ContentPage.jsx'
+import SearchResultsPage from './pages/SearchResultsPage.jsx'
 
 const router = createBrowserRouter([
     {
@@ -26,7 +24,8 @@ const router = createBrowserRouter([
             },
             {
                 path: '/blog/:slug',
-                element: <SingleBlogPage />,
+                element: <ContentPage page="blog"/>,
+                //element: <SingleBlogPage />,
             },
             {
                 path: '/review',
@@ -34,7 +33,8 @@ const router = createBrowserRouter([
             },
             {
                 path: '/review/:slug',
-                element: <SingleReviewPage />,
+                element: <ContentPage page="review"/>,
+                //element: <SingleReviewPage />,
             },
             {
                 path: '/list',
@@ -42,7 +42,13 @@ const router = createBrowserRouter([
             },
             {
                 path: '/list/:slug',
-                element: <SingleListPage />,
+                element: <ContentPage page="list"/>,
+                //element: <SingleListPage />,
+            },
+            {
+                path: '/search',
+                element: <SearchResultsPage />,
+                //element: <SingleListPage />,
             },
         ],
     },

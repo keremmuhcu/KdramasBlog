@@ -5,13 +5,16 @@ import { formatDate } from "../../utils/formatDate";
 
 
 export const data = {
-  title: "Goblin",
+  title: "Goblin | Dizi İncelemesi",
+  description : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam pretium commodo magna, quis bibendum augue dapibus vitae. Vestibulum ante ipsum primis in",
   slug: "goblin",
-  cover: goblin,
+  dramaTitle: "Goblin",
+  cover: goblin, // ileride imagekit eklediğimde link bilgisi olacak burada
   date: new Date("2025-05-07T14:30:00"),
   type: "İnceleme",
-  polaroid: polaroid,
-  releaseYear: 2016
+  polaroid: polaroid, // // ileride imagekit eklediğimde link bilgisi olacak burada
+  releaseYear: 2016,
+  readTime: 7
 };
 
 <img src={data.cover} className='lg:h-[425px]' alt='cover'/>

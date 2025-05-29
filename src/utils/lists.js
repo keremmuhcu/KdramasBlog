@@ -81,3 +81,5 @@ export const getLatestLists = (count = 5) => {
   return lists.slice(0, count);
 };
 
+export {lists}
+

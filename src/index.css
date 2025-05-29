@@ -4,6 +4,8 @@
 @theme {
   --font-inter: Inter, sans-serif;
 
+  --breakpoint-xs: 30rem;
+
   --color-primary: #f4eeff;
   --color-secondary: #dcd6f7;
   --color-tertiary: #a6b1e1;

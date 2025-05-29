@@ -37,43 +37,50 @@ const BlogPage = () => {
   }
 
   return (
-    <div className="space-y-8">
-      <BlogOrListFilters
-        searchTerm={searchTerm}
-        onSearchChange={handleSearchChange}
-        sortBy={sortBy}
-        onSortChange={handleSortChange}
-        totalResults={blogData.totalBlogs}
-        onClearFilters={clearFilters}
-        placeholder="Blog ara"
-        notFoundMessage="Hiç blog bulunamadı"
+    <>
+      <title>Blog - kdramalarım</title>
+      <meta
+        name="description"
+        content="Kore kültürü, dizi dünyası ve izlenimler üzerine yazılar. Kore dizilerine dair samimi ve özgün içerikler, bloglar burada."
       />
-
-      {isLoading && <LoadingSpinner />}
-
-      {!isLoading && blogData.blogs.length > 0 && (
-        <BlogGrid blogs={blogData.blogs} />
-      )}
-
-      {!isLoading && blogData.blogs.length === 0 && searchTerm && (
-        <NoSearchResults
-          onClearSearch={clearFilters}
+      <div className="space-y-8">
+        <BlogOrListFilters
           searchTerm={searchTerm}
-          buttonText="Tüm Blogları Göster"
+          onSearchChange={handleSearchChange}
+          sortBy={sortBy}
+          onSortChange={handleSortChange}
+          totalResults={blogData.totalBlogs}
+          onClearFilters={clearFilters}
+          placeholder="Blog ara"
+          notFoundMessage="Hiç blog bulunamadı"
         />
-      )}
 
-      {!isLoading && blogData.totalPages > 1 && (
-        <Pagination
-          currentPage={blogData.currentPage} // Veya direkt useBlogData'dan gelen currentPage
-          totalPages={blogData.totalPages}
-          totalBlogs={blogData.totalBlogs}
-          onPageChange={handlePageChange}
-          hasPrevPage={blogData.hasPrevPage}
-          hasNextPage={blogData.hasNextPage}
-        />
-      )}
-    </div>
+        {isLoading && <LoadingSpinner />}
+
+        {!isLoading && blogData.blogs.length > 0 && (
+          <BlogGrid blogs={blogData.blogs} />
+        )}
+
+        {!isLoading && blogData.blogs.length === 0 && searchTerm && (
+          <NoSearchResults
+            onClearSearch={clearFilters}
+            searchTerm={searchTerm}
+            buttonText="Tüm Blogları Göster"
+          />
+        )}
+
+        {!isLoading && blogData.totalPages > 1 && (
+          <Pagination
+            currentPage={blogData.currentPage} // Veya direkt useBlogData'dan gelen currentPage
+            totalPages={blogData.totalPages}
+            totalBlogs={blogData.totalBlogs}
+            onPageChange={handlePageChange}
+            hasPrevPage={blogData.hasPrevPage}
+            hasNextPage={blogData.hasNextPage}
+          />
+        )}
+      </div>
+    </>
   );
 };
 

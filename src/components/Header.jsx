@@ -44,7 +44,7 @@ const Header = () => {
           </nav>
 
           {/* Masaüstü Arama */}
-          <Search className="hidden md:flex flex-1 max-w-xs" />
+          <Search className="hidden md:flex flex-1 max-w-xs" closeMenu={closeMenu} />
 
           {/* Mobil Menü Butonu */}
           <button
@@ -64,7 +64,7 @@ const Header = () => {
           <div className="container mx-auto px-4 py-4">
             {/* Mobil Arama (sadece küçük ekranlarda) */}
             <div className="md:hidden mb-4">
-              <Search className="w-full" isMobile={true} />
+              <Search className="w-full" isMobile={true} closeMenu={closeMenu} />
             </div>
 
             <div className="flex flex-col gap-4">

@@ -28,7 +28,7 @@ export const getReviewsWithPagination = (page = 1, limit = 8, searchTerm = "", s
   // Arama filtresi (sadece başlıkta)
   if (searchTerm) {
     filtered = filtered.filter(review =>
-      review.data.title.toLowerCase().includes(searchTerm.toLowerCase())
+      review.data.dramaTitle.toLowerCase().includes(searchTerm.toLowerCase())
       // İsterseniz diğer alanları da ekleyebilirsiniz:
       // || (review.data.type && review.data.type.toLowerCase().includes(searchTerm.toLowerCase()))
     );
@@ -73,3 +73,5 @@ export const getReviewsWithPagination = (page = 1, limit = 8, searchTerm = "", s
 export const getLatestReviews = (count = 5) => {
   return reviews.slice(0, count);
 };
+
+export {reviews}

@@ -29,7 +29,7 @@ const BlogCard = ({ blog, index }) => {
         )}
         <div className="p-5 flex flex-col flex-1">
           <div className="flex-1 space-y-3">
-            <h2 className="font-bold text-gray-900 text-lg leading-tight line-clamp-2 group-hover:text-darky transition-colors duration-200">
+            <h2 className="font-bold text-gray-900 text-lg leading-tight group-hover:text-darky transition-colors duration-200">
               {blog.data.title}
             </h2>
             {blog.data.description && (

@@ -5,7 +5,8 @@ import { formatDate } from "../../utils/formatDate";
 
 
 export const data = {
-  title: "My Liberation Notes",
+  title: "My Liberation Notes | Dizi İncelemesi",
+  dramaTitle: "My Liberation Notes",
   slug: "my-liberation-notes",
   cover: hero,
   date: new Date("2025-05-01T14:30:00"),
@@ -13,9 +14,6 @@ export const data = {
   polaroid: polaroid,
   releaseYear: 2022
 };
-
-<small className='text-gray-700'>{formatDate(data.date)} • {data.type}</small>
-# {data.title}
 
 
 <img src={data.cover} alt='cover'/>

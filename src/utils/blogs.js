@@ -80,3 +80,5 @@ export const getBlogsWithPagination = (
 export const getLatestBlogs = (count = 5) => {
   return blogs.slice(0, count);
 };
+
+export {blogs}

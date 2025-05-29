@@ -38,44 +38,51 @@ const ReviewPage = () => {
   }
 
   return (
-    <div className="space-y-8">
-      <ReviewFilters
-        searchTerm={searchTerm}
-        onSearchChange={handleSearchChange}
-        sortBy={sortBy}
-        onSortChange={handleSortChange}
-        totalResults={reviewData.totalReviews}
-        onClearFilters={clearFilters}
+    <>
+      <title>İncelemeler - kdramalarım</title>
+      <meta
+        name="description"
+        content="İzlediğim Kore dizilerine dair detaylı incelemeler, karakter analizleri ve kişisel yorumlar. İzlediğin diziye farklı bir gözden bak!"
       />
-
-      {/* Filtreleme sırasında ara yükleme göstergesi */}
-      {isLoading && reviewData.reviews.length > 0 && (
-        <LoadingSpinner message="İncelemeler güncelleniyor..." />
-      )}
-
-      {!isLoading && reviewData.reviews.length > 0 && (
-        <ReviewGrid reviews={reviewData.reviews} />
-      )}
-
-      {!isLoading && reviewData.reviews.length === 0 && searchTerm && (
-        <NoSearchResults
-          onClearSearch={clearFilters}
+      <div className="space-y-8">
+        <ReviewFilters
           searchTerm={searchTerm}
-          buttonText="Tüm İncelemeleri Göster"
+          onSearchChange={handleSearchChange}
+          sortBy={sortBy}
+          onSortChange={handleSortChange}
+          totalResults={reviewData.totalReviews}
+          onClearFilters={clearFilters}
         />
-      )}
 
-      {!isLoading && reviewData.totalPages > 1 && (
-        <Pagination
-          currentPage={reviewData.currentPage}
-          totalPages={reviewData.totalPages}
-          totalBlogs={reviewData.totalReviews} // Prop adını totalItems olarak değiştirmek daha iyi olabilir
-          onPageChange={handlePageChange}
-          hasPrevPage={reviewData.hasPrevPage}
-          hasNextPage={reviewData.hasNextPage}
-        />
-      )}
-    </div>
+        {/* Filtreleme sırasında ara yükleme göstergesi */}
+        {isLoading && reviewData.reviews.length > 0 && (
+          <LoadingSpinner message="İncelemeler güncelleniyor..." />
+        )}
+
+        {!isLoading && reviewData.reviews.length > 0 && (
+          <ReviewGrid reviews={reviewData.reviews} />
+        )}
+
+        {!isLoading && reviewData.reviews.length === 0 && searchTerm && (
+          <NoSearchResults
+            onClearSearch={clearFilters}
+            searchTerm={searchTerm}
+            buttonText="Tüm İncelemeleri Göster"
+          />
+        )}
+
+        {!isLoading && reviewData.totalPages > 1 && (
+          <Pagination
+            currentPage={reviewData.currentPage}
+            totalPages={reviewData.totalPages}
+            totalBlogs={reviewData.totalReviews} // Prop adını totalItems olarak değiştirmek daha iyi olabilir
+            onPageChange={handlePageChange}
+            hasPrevPage={reviewData.hasPrevPage}
+            hasNextPage={reviewData.hasNextPage}
+          />
+        )}
+      </div>
+    </>
   );
 };
 
