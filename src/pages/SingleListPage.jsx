@@ -1,6 +1,7 @@
 import { useParams, Link, Navigate } from "react-router";
 import MDXLayout from "../layouts/MDXLayout";
 import { getListBySlug } from "../utils/lists";
+import { formatDate } from "../utils/formatDate";
 
 const SingleListPage = () => {
   const { slug } = useParams(); // URL'den slug parametresini alıyoruz
@@ -16,9 +17,11 @@ const SingleListPage = () => {
   const { Content, data } = list; // MDX bileşenini ve meta veriyi alıyoruz
 
   return (
-    <MDXLayout data={data}>
-      <Content />
-    </MDXLayout>
+      <div>
+        <MDXLayout data={data}>
+          <Content />
+        </MDXLayout>
+      </div>
   );
 };
 

@@ -50,9 +50,9 @@ const ListCard = ({ list, index }) => {
         </div>
 
         {/* Sağ Üst: Okuma Süresi */}
-        <div className="absolute top-3 right-3 bg-sky-500 text-white text-xs font-semibold px-3 py-1.5 rounded-full shadow-md">
-          {list.readTime} dk okuma
-        </div>
+        <div className="absolute top-3 right-1 sm:top-auto sm:bottom-1 lg:right-3 lg:bottom-3 bg-darky/75 text-white text-xs font-semibold px-3 py-1.5 rounded-full shadow-md">
+  {list.readTime} dk okuma
+</div>
       </article>
     </Link>
   );
