@@ -9,6 +9,7 @@ import ListPage from './pages/ListPage'
 import './index.css'
 import ContentPage from './pages/ContentPage.jsx'
 import SearchResultsPage from './pages/SearchResultsPage.jsx'
+import AboutPage from './pages/AboutPage.jsx'
 
 const router = createBrowserRouter([
     {
@@ -48,6 +49,11 @@ const router = createBrowserRouter([
             {
                 path: '/search',
                 element: <SearchResultsPage />,
+                //element: <SingleListPage />,
+            },
+            {
+                path: '/about',
+                element: <AboutPage />,
                 //element: <SingleListPage />,
             },
         ],

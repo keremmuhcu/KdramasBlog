@@ -30,14 +30,20 @@ export const searchAllContent = (searchTerm) => {
 
   const allItems = [...blogs, ...reviews, ...lists];
 
-  const normalizedSearchTR = normalizeStringForSearch(searchTerm.trim(), 'tr-TR');
-  let results = filterItems(allItems, normalizedSearchTR, 'tr-TR');
+  let results = allItems.filter(item =>
+      item.data.title.toLowerCase().includes(searchTerm.toLowerCase())
+      // İsterseniz diğer alanları da ekleyebilirsiniz:
+      // || (review.data.type && review.data.type.toLowerCase().includes(searchTerm.toLowerCase()))
+    );
+
+  //const normalizedSearchTR = normalizeStringForSearch(searchTerm.trim(), 'tr-TR');
+  //let results = filterItems(allItems, normalizedSearchTR, 'tr-TR');
 
   // Eğer Türkçe aramada sonuç bulunamadıysa, İngilizce dene
-  if (results.length === 0) {
-    const normalizedSearchEN = normalizeStringForSearch(searchTerm.trim(), 'en-US');
-    results = filterItems(allItems, normalizedSearchEN, 'en-US');
-  }
+  // if (results.length === 0) {
+  //   const normalizedSearchEN = normalizeStringForSearch(searchTerm.trim(), 'en-US');
+  //   results = filterItems(allItems, normalizedSearchEN, 'en-US');
+  // }
 
   // Sonuçları tarihe göre sırala
   results.sort((a, b) => new Date(b.data.date) - new Date(a.data.date));

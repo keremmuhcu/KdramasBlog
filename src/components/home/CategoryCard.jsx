@@ -14,7 +14,7 @@ const CategoryCard = ({ category }) => {
           />
           {/* Renkler doğrudan HomePage'den veya categoriesConfig'den gelebilir */}
           {/* Örnek: <div className={`absolute inset-0 bg-gradient-to-t ${category.gradientColor || 'from-gray-400 to-gray-600'} opacity-30 group-hover:opacity-20 transition-opacity duration-300`}></div> */}
-          <div
+          {/* <div
             className={`absolute inset-0 bg-gradient-to-t ${
               category.key === "blogs"
                 ? "from-blue-400 to-blue-600"
@@ -22,7 +22,7 @@ const CategoryCard = ({ category }) => {
                 ? "from-green-400 to-green-600"
                 : "from-purple-400 to-purple-600" // Default for lists
             } opacity-30 group-hover:opacity-20 transition-opacity duration-300`}
-          ></div>
+          ></div> */}
         </div>
         <div className="p-6">
           <h3 className="text-xl font-bold text-gray-800 mb-2 group-hover:text-darky transition-colors">

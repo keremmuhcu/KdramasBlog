@@ -1,3 +1,5 @@
+//src/pages/ContentPage.jsx
+
 import { useParams, Navigate } from "react-router";
 import MDXLayout from "../layouts/MDXLayout";
 import { getListBySlug } from "../utils/lists";
@@ -36,6 +38,7 @@ const ContentPage = ({ page }) => {
       <MDXLayout data={data}>
         <Content />
       </MDXLayout>
+      {/* yorumlar kısmı gelecek */}
     </>
   );
 };
