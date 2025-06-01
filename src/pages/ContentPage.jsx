@@ -6,6 +6,8 @@ import { getListBySlug } from "../utils/lists";
 import { getReviewBySlug } from "../utils/reviews";
 import { getBlogBySlug } from "../utils/blogs";
 import { useMemo } from "react";
+import CommentForm from "../components/comment/CommentForm";
+import CommentsSection from "../components/comment/CommentsSection";
 
 const getPageContentBySlug = (page, slug) => {
   const fetchers = {
@@ -39,6 +41,7 @@ const ContentPage = ({ page }) => {
         <Content />
       </MDXLayout>
       {/* yorumlar kısmı gelecek */}
+      <CommentsSection />
     </>
   );
 };

@@ -3,7 +3,7 @@ import { Calendar, Clock, ArrowRight, Star, Newspaper, Film, ListOrdered } from 
 
 const Sidebar = ({ isTypeReview, sideBarDatas }) => {
   return (
-    <div className="w-full lg:w-1/3 flex flex-col gap-8 border-t lg:border-t-0 lg:border-l border-secondary/30 pt-8 lg:pt-0 lg:pl-8">
+    <div className="w-full lg:w-1/3 flex flex-col gap-8 border-t lg:border-t-0 lg:border-l border-secondary pt-8 lg:pt-0 lg:pl-8">
       {/* Polaroid Image Section */}
       {isTypeReview && (
         <div className="relative group">
