@@ -5,7 +5,7 @@ import { formatDate } from "../../utils/formatDate";
 const ReviewCard = ({ review, index }) => {
   return (
     <Link
-      to={`/review/${review.slug}`}
+      to={`/incelemeler/${review.slug}`}
       className="group block bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
     >
       {/* Görsel Bölümü */}

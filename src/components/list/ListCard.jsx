@@ -9,7 +9,7 @@ const ListCard = ({ list, index }) => {
 
   return (
     <Link
-      to={`/list/${list.slug}`}
+      to={`/listeler/${list.slug}`}
       className="block group mb-6 transform transition-all duration-300 hover:shadow-2xl hover:-translate-y-1  rounded-lg"
       aria-label={`Makaleyi oku: ${list.title}`}
     >

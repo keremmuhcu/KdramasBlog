@@ -32,30 +32,30 @@ const router = createBrowserRouter([
                 //element: <SingleBlogPage />,
             },
             {
-                path: '/review',
+                path: '/incelemeler',
                 element: <ReviewPage />,
             },
             {
-                path: '/review/:slug',
+                path: '/incelemeler/:slug',
                 element: <ContentPage page="review"/>,
                 //element: <SingleReviewPage />,
             },
             {
-                path: '/list',
+                path: '/listeler',
                 element: <ListPage />,
             },
             {
-                path: '/list/:slug',
+                path: '/listeler/:slug',
                 element: <ContentPage page="list"/>,
                 //element: <SingleListPage />,
             },
             {
-                path: '/search',
+                path: '/ara',
                 element: <SearchResultsPage />,
                 //element: <SingleListPage />,
             },
             {
-                path: '/about',
+                path: '/hakkimda',
                 element: <AboutPage />,
                 //element: <SingleListPage />,
             },

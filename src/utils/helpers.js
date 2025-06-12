@@ -7,8 +7,8 @@ export const getTypePath = (typeString) => {
     .replace(/i̇/g, 'i');
 
   if (normalizedType === 'blog') return 'blog';
-  if (normalizedType === 'inceleme') return 'review';
-  if (normalizedType === 'liste') return 'list';
+  if (normalizedType === 'inceleme') return 'incelemeler';
+  if (normalizedType === 'liste') return 'listeler';
   
   console.warn("Unknown type for path generation:", typeString, "Normalized:", normalizedType);
   return 'unknown';

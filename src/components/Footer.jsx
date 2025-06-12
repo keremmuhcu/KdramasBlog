@@ -17,7 +17,7 @@ const Footer = () => {
 
           {/* İsteğe bağlı: sosyal medya linkleri veya diğer linkler */}
           <Link
-            to="/about"
+            to="/hakkimda"
             className="text-gray-600 hover:text-gray-900 transition-colors text-sm"
           >
             Hakkımda

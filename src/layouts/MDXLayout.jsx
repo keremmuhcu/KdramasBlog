@@ -10,7 +10,7 @@ import { formatDate } from "../utils/formatDate";
 
 const MDXLayout = ({ children, data }) => {
   const location = useLocation();
-  const isTypeReview = location.pathname.startsWith("/review");
+  const isTypeReview = location.pathname.startsWith("/incelemeler");
   const [isLoading, setIsLoading] = useState(true);
   const [sideBarDatas, setSideBarDatas] = useState({
     blogs: [],

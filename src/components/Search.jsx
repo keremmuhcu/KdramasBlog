@@ -10,7 +10,7 @@ const Search = ({ className = "", isMobile = false , closeMenu}) => {
     e.preventDefault(); // Formun sayfa yenilemesini engelle
     if (searchTerm.trim()) {
       closeMenu(true)
-      navigate(`/search?q=${encodeURIComponent(searchTerm.trim())}`);
+      navigate(`/ara?q=${encodeURIComponent(searchTerm.trim())}`);
     }
   };
 
