@@ -39,8 +39,12 @@ const AboutPage = () => {
           </p>
 
           <p>
+            İncelemeler, diziyi izlemiş olanlar içindir. Baştan aşağı <strong>spoiler</strong> içerir. Çoğunlukla dizinin konusu, özeti gibi bilgiler yer almaz. Yazılar dağınık, yetersiz ve kısa olabilir. Amacım kendi kafamı boşaltmak yani öncelikle kendim için yazıyorum.
+          </p>
+
+          <p>
             Şikayet ve önerileriniz için mail atabilirsiniz:{" "}
-            {<span className="font-bold">admin@kdramalarim.com</span>}
+            {<strong>admin@kdramalarim.com</strong>}
           </p>
         </div>
       </div>

@@ -4,7 +4,6 @@ import { formatDate } from "../../utils/formatDate";
 ("../../utils/formatDate");
 
 const ListCard = ({ list, index }) => {
-
   list = list.data;
 
   return (
@@ -24,21 +23,20 @@ const ListCard = ({ list, index }) => {
         </div>
 
         {/* Sağ Taraf: İçerik */}
-        <div className="p-5 flex flex-col flex-grow justify-between">
+        <div className="px-5 pt-4 flex flex-col flex-grow justify-between">
           <div>
             <h2 className="text-xl lg:text-2xl font-bold text-gray-800 group-hover:text-darky transition-colors duration-300 mb-2">
               {list.title}
             </h2>
-            <p className="text-sm text-gray-500 mb-3">
-              {formatDate(list.date)}
-            </p>
+            <p className="text-gray-600 text-sm">{list.description}</p>
           </div>
+          <p className="text-sm text-gray-500 mb-3">{formatDate(list.date)}</p>
         </div>
 
         {/* Sağ Üst: Okuma Süresi */}
         <div className="absolute top-3 right-1 sm:top-auto sm:bottom-1 lg:right-3 lg:bottom-3 bg-darky/75 text-white text-xs font-semibold px-3 py-1.5 rounded-full shadow-md">
-  {list.readTime} dk okuma
-</div>
+          {list.readTime} dk okuma
+        </div>
       </article>
     </Link>
   );

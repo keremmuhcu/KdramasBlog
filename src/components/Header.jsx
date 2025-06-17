@@ -32,8 +32,8 @@ const Header = () => {
                 key={to}
                 to={to}
                 className={({isActive}) => 
-                  `font-medium hover:text-accent transition-colors whitespace-nowrap ${
-                    isActive ? "text-darky font-bold border-b-2 border-darky" : "hover:text-darky"
+                  `hover:text-accent transition-colors whitespace-nowrap ${
+                    isActive ? "text-darky font-bold border-b-2 border-darky" : "hover:text-darky font-medium"
                   }`
                   
                 }
