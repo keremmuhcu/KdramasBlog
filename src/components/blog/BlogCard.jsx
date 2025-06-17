@@ -2,6 +2,7 @@ import { Link } from "react-router"; // react-router-dom kullandığınızı var
 import { formatDate } from "../../utils/formatDate";
 ("../../utils/formatDate");
 import { ChevronRight } from "lucide-react";
+import Image from "../Image";
 
 const BlogCard = ({ blog, index }) => {
   return (
@@ -10,7 +11,7 @@ const BlogCard = ({ blog, index }) => {
         {blog.data.cover && (
           <div className="relative overflow-hidden bg-gray-100">
             <div className="aspect-[16/10] relative">
-              <img
+              <Image
                 src={blog.data.cover}
                 alt={`${blog.data.title} kapak görseli`}
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

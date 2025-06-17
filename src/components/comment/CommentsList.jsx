@@ -4,7 +4,7 @@ import { useParams } from "react-router";
 
 const fetchComments = async (contentID) => {
   const { data } = await axios.get(
-    `http://localhost/projects/comments-api/api/get_comments.php?contentID=${contentID}`
+    `https://kdramalarim.com/api/get_comments.php?contentID=${contentID}`
   );
   return data;
 };

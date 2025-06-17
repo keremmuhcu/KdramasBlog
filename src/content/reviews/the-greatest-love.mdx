@@ -1,28 +1,26 @@
-import cover from "../../assets/the-greatest-love-cover.png";
-import polaroid from "../../assets/the-greatest-love-polaroid.png";
-import image1 from "../../assets/the-greatest-love-image-1.png";
+import Image from "../../components/Image"
 
 export const data = {
   title: "The Greatest Love | Dizi İncelemesi",
   dramaTitle: "The Greatest Love",
   description: "Cha Seung-Won'un jest ve mimikleriyle harikalar yarattığı dizi.",
   slug: "the-greatest-love",
-  cover: cover,
+  cover: "review/the-greatest-love-cover.png",
   date: new Date("2022-08-28T02:40:00"),
   type: "İnceleme",
-  polaroid: polaroid,
+  polaroid: "review/the-greatest-love-polaroid.png",
   releaseYear: 2011,
   readTime: 2
 };
 
-<img  src={cover} alt="cover" />
+<Image  src={data.cover} alt="cover" />
 
 
 Kore'nin sevilen senarist kardeşlerin (<a href="https://en.wikipedia.org/wiki/Hong_sisters" target="_blank">**Hong Sisters**</a>  olarak bilinirler) bana göre *The Master's Sun*'dan (onda da başrol Kong Hyo-Jin) sonra en iyi ikinci işi. Cha Seung-Won jest ve mimikleriyle harikalar yarattığı yaratmış. Hâlâ şu <a href="https://www.youtube.com/watch?app=desktop&t=295&v=1j1bBxnQZwQ" target="_blank">**sahnelere**</a> gülüyorum.
 
 İlk başlarda hatunların efendi adam yerine piç tercihi yolunda ilerleyen ama piç adamın imajını çizdirecek derecede fedakarlıklar yapmasıyla pek de piç olmadığı dizi. Efendi doktorumuz iyi hoş da o annesi yok mu... İşte benim Kore dizilerinde en hazzetmediğim unsur bu anneler. Nedir bu sürekli başkaları ne der, en iyisi benim olsun sürekli çevreme hava atayım, çocuğumu evlendireyim, benim istediğim olsun hevesi ya?! O kadar bayıyor ki beni anlatamam. Allah'tan çok sahnesi yoktu da içine etmedi dizinin.
 
-<img  src={image1} alt="the-greatest-love-image-1" />
+<Image  src="review/the-greatest-love-image-1.png" alt="the-greatest-love-image-1" />
 
 Dizide bolca Kore dizi sektörüne göndermeler, referanslar vardı. Bir zamanlar TRT'de yayınlanan Muhteşem Kraliçe ve Dae Jang Geum'a olanlar gülümsetti. Secret Garden'a olan ise kahkaha attırdı.
 

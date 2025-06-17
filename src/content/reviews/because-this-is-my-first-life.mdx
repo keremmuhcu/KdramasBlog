@@ -1,21 +1,19 @@
-import cover from "../../assets/because-this-is-my-first-life-cover.jpg";
-import image1 from "../../assets/because-this-is-my-first-life-image-1.jpg"
-import polaroid from "../../assets/because-this-is-my-first-life-polaroid.png";
+import Image from "../../components/Image"
 
 export const data = {
   title: "Because This Is My First Life | Dizi İncelemesi",
   dramaTitle: "Because This Is My First Life",
   description: "Genel olarak günümüzün sorunlarına değinmesiyle ve bunu nahif bir şekilde anlatmasıyla güzel bir tat bırakan bir dizi.",
   slug: "because-this-is-my-first-life",
-  cover: cover,
+  cover: "review/because-this-is-my-first-life-cover.jpg",
   date: new Date("2023-06-24T01:05:00"),
   type: "İnceleme",
-  polaroid: polaroid,
+  polaroid: "review/because-this-is-my-first-life-polaroid.png",
   releaseYear: 2017,
   readTime: 3
 };
 
-<img  src={cover} alt="cover" />
+<Image  src={data.cover} alt="cover" />
 
 Gereksiz uzatılmış bir başka Kore dizisi. Adamlar dizileri çoğunlukla 16 bölüm yapıyor zaten ama bazılarına o bile fazla geliyor. son zamanlarda 8-12 bölümlerde diziler görüyorum ve bu gibi yapımlar için kesinlikle kafi. Lee Min-Ki'nin oyunculuğunu hiç beğenmedim, çok donuk, duygusuz geldi. Aktaramadı bana. Diziye gelecek olursam;
 
@@ -26,7 +24,7 @@ Evin taksitlerini daha rahat ödeyebilmek için kiracı arayan adamın ve ucuza 
 
 
 ### Ve bu dizide herkes haklıydı ya, kimi dinlesem hak verdim.
-<img  src={image1} alt="because-this-is-my-first-life-image-1" />
+<Image  src="review/because-this-is-my-first-life-image-1.jpg" alt="because-this-is-my-first-life-image-1" />
 
 Kanepe abla evlenmek istiyor, yaşı geliyor, çocuk istiyor ve 7 yıl olmuş: **Haklı.** 
 

@@ -7,6 +7,7 @@ import { getLatestLists } from "../utils/lists";
 import { useEffect, useState } from "react";
 import Sidebar from "../components/Sidebar";
 import { formatDate } from "../utils/formatDate";
+import Image from "../components/Image";
 
 const MDXLayout = ({ children, data }) => {
   const location = useLocation();
@@ -42,7 +43,7 @@ const MDXLayout = ({ children, data }) => {
           {formatDate(data.date)} • {<span className="font-bold text-darky">{data.type}</span>} • {data.readTime} dk okuma
         </small>
         <h1>{data.title}</h1>
-        {!isTypeReview && <img src={data.cover} alt="" />} {/* Eğer inceleme ise cover'ı mdx içine koy */}
+        {!isTypeReview && <Image src={data.cover} alt="" />} {/* Eğer inceleme ise cover'ı mdx içine koy */}
       </div>
       <div>
         <div className="flex flex-col lg:flex-row w-full gap-8">

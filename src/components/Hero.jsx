@@ -1,14 +1,13 @@
-import hero from "../assets/kdramalar-nedir-turleri-kliseleri-ve-daha-fazlasi-cover.png";
 import Image from "./Image";
 const Hero = () => {
   return (
     <div className="relative cursor-pointer group rounded-xl h-64 sm:h-96 shadow-lg hover:shadow-2xl overflow-hidden">
-      <img
+      {/* <img
         src={hero}
         alt="hero-cover-image"
         className="object-fill md:object-cover w-full h-full rounded-xl transition-transform duration-300 group-hover:scale-105" // object-cover daha iyi olabilir, scale eklendi
-      />
-      {/* <Image className={"object-fill md:object-cover w-full h-full rounded-xl transition-transform duration-300 group-hover:scale-105"} src="hero.png"/> */}
+      /> */}
+      <Image className={"object-fill md:object-cover w-full h-full rounded-xl transition-transform duration-300 group-hover:scale-105"} src="hero.png"/>
       <div className="hidden lg:block absolute inset-0 bg-black opacity-0 group-hover:opacity-60 transition-opacity duration-300 rounded-xl z-10"></div>
 
       <h1

@@ -1,5 +1,4 @@
 import { Link } from "react-router"; // Bu import istendiği gibi bırakıldı.
-// import { TrendingUp } from "lucide-react"; // Artık HomeFeaturedSection içinde değil, gerekirse burada kalabilir
 import Hero from "../components/Hero";
 import LoadingSpinner from "../components/common/LoadingSpinner";
 import HomeCategoriesSection from "../components/home/HomeCategoriesSection";

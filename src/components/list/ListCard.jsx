@@ -1,6 +1,7 @@
 // ListCard.jsx
 import { Link } from "react-router"; // dom kullanmıyorum. bunu kullan!
 import { formatDate } from "../../utils/formatDate";
+import Image from "../Image";
 ("../../utils/formatDate");
 
 const ListCard = ({ list, index }) => {
@@ -15,7 +16,7 @@ const ListCard = ({ list, index }) => {
       <article className="flex flex-col sm:flex-row bg-secondary/70 rounded-lg shadow-lg overflow-hidden relative h-full">
         {/* Sol Taraf: Kapak Görseli */}
         <div className="w-full sm:w-1/3 md:w-48 lg:w-64 flex-shrink-0 h-48 sm:h-auto">
-          <img
+          <Image
             src={list.cover} // Eğer list.cover bir string ve hero bir import ise, burayı ona göre ayarlayın. Örn: src={list.cover === 'hero' ? heroImportedVariable : list.cover}
             alt={`Kapak görseli: ${list.title}`}
             className="w-full h-full object-cover" // object-cover resmi kırparak sığdırır

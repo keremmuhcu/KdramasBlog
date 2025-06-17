@@ -1,20 +1,19 @@
-import cover from "../../assets/another-miss-oh-cover.jpg";
-import polaroid from "../../assets/another-miss-oh-polaroid.png";
+import Image from "../../components/Image"
 
 export const data = {
   title: "Another Miss Oh | Dizi İncelemesi",
   dramaTitle: "Another Miss Oh",
   description: "Ana karakterlerinin kötü olduğu bir dizi.",
   slug: "another-miss-oh",
-  cover: cover,
+  cover: "review/another-miss-oh-cover.jpg",
   date: new Date("2023-11-14T13:25:00"),
   type: "İnceleme",
-  polaroid: polaroid,
+  polaroid: "review/another-miss-oh-polaroid.png",
   releaseYear: 2016,
   readTime: 2
 };
 
-<img  src={cover} alt="cover" />
+<Image  src={data.cover} alt="cover"/>
 
 Başroldeki Seo Hyun-Jin ablayı ilk kez izledim ve çok beğendim bir tık taşımış diziyi diyebilirim. Özellikle kavga sahnelerinde oturduğum yerde germeyi başardı beni. Kesinlikle tartışmak istemeyeceğim tiplerden. Zaten o sene Kore'nin en prestijli ödüllerinden olan Baeksang Sanat Ödülleri'nde en iyi kadın oyuncu ödülünü almış kendisi.
 

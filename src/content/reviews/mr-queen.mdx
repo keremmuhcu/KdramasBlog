@@ -1,21 +1,19 @@
-import cover from "../../assets/mr-queen-cover.jpg";
-import image1 from "../../assets/mr-queen-image-1.jpg"
-import polaroid from "../../assets/mr-queen-polaroid.png";
+import Image from "../../components/Image"
 
 export const data = {
   title: "Mr. Queen | Dizi İncelemesi",
   dramaTitle: "Mr. Queen",
   description: "Shin Hye-Sun'un harikalar yarattığı tarihi, fantastik, romantik dizi.",
   slug: "mr-queen",
-  cover: cover,
+  cover: "review/mr-queen-cover.jpg",
   date: new Date("2023-02-28T00:13:00"),
   type: "İnceleme",
-  polaroid: polaroid,
+  polaroid: "review/mr-queen-polaroid.png",
   releaseYear: 2020,
   readTime: 3
 };
 
-<img  src={cover} alt="cover" />
+<Image  src={data.cover} alt="cover" />
 
 Ben bitirdikten bir hafta sonra Netflix'e gelen dizi. Buradan şansıma selamlar. Öncelikle Shin Hye-Sun bu dizideki oyunculuğuyla izlediğim en komik kadın oyuncu performanslarından birini sergilemiş ve resmen diziyi tek başına sırtlamış götürmüş. Öyle çok büyük beklentilerle başlamamıştım yani Korelilerin klasik fantastik yapımlarından biri olduğunu düşündüm ama başından sonuna o kadar eğlendirdi, güldürdü ki sonlara doğru bozacak diye korkmadım değil. Çünkü bunların çoğu dizisinin gidişatı böyledir.
 
@@ -23,7 +21,7 @@ Kraliçe Bey'in tepkileri, agresif tavırları, bakışları, kaşları, ense ka
 
 Kralımız, canlandıran oyuncu sebebiyle bana pek sarmadı ama o da fena değildi. Tarihte yeri pek olmayan kukla kral bu dizide "Başroller her zaman süperdir!" felsefesiyle farklı yazılmış ve tabii artı olarak romantik. Kraliçenin günümüz diliyle söylediği sözlere anlam araması, kafasının karışması bunun üzerine bu kelimeleri kitaba yazıp sözlük haline getirmesi yine bu felsefeye dayanır. Gerçekte bir kralın asla istemeyeceği "halkın düşünmesi, kralı seçme hakkına sahip olması" fikirlerini kabul etmesi de nasıl desem pek mantıklı değil. Gerçi dizide kadın bedeni içinde yaşayan erkek ruh var ben de ne diyorsam artık. Finalde bakanları yargıladığı sırada yaptığı konuşma şu an Türkiye için birebir uyuyor. Sonuç itibariyle olması gereken kral gibi kraldır.
 
-<img  src={image1} alt="mr-queen-image-1" />
+<Image  src="review/mr-queen-image-1.jpg" alt="mr-queen-image-1" />
 
 Bazı yan karakterler de gayet başarılıydı. Hırslı erkek sevmeyen hanım kızımız -o çocuğu boşuna üzdün- ve dürbünden kaslı erkek bakıp kraliçeye olan öfkesini azaltan hanım teyzemiz gibi kahrımı çeken iki kişi olsa, bu dünyada stressiz ve rahat hayat yaşardım yeminle.
 

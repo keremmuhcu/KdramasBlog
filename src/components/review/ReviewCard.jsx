@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import { Clock, Calendar, Star } from "lucide-react";
 import { formatDate } from "../../utils/formatDate";
+import Image from "../Image";
 
 const ReviewCard = ({ review, index }) => {
   return (
@@ -11,7 +12,7 @@ const ReviewCard = ({ review, index }) => {
       {/* Görsel Bölümü */}
       <div className="relative overflow-hidden">
         {review.data.polaroid && (
-          <img
+          <Image
             src={review.data.polaroid}
             alt={`${review.data.polaroid} Afişi`}
             className="w-full h-full sm:h-96 md:h-full object-fill group-hover:scale-110 transition-transform duration-300"

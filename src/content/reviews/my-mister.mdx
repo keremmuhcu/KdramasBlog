@@ -1,20 +1,19 @@
-import cover from "../../assets/my-mister-cover.jpg";
-import polaroid from "../../assets/my-mister-polaroid.png";
+import Image from "../../components/Image"
 
 export const data = {
   title: "My Mister | Dizi İncelemesi",
   dramaTitle: "My Mister",
   description: `Hayatından içinden, kargaşa ve koşuşturmanın içinden bize "İyilik iyidir!" diye bağıran müthiş dizi.`,
   slug: "my-mister",
-  cover: cover,
+  cover: "review/my-mister-cover.jpg",
   date: new Date("2024-05-18T17:09:00"),
   type: "İnceleme",
-  polaroid: polaroid,
+  polaroid: "review/my-mister-polaroid.png",
   releaseYear: 2018,
   readTime: 3
 };
 
-<img  src={cover} alt="cover" />
+<Image  src={data.cover} alt="cover" />
 
 Hayatından içinden, kargaşa ve koşuşturmanın içinden bize **"İyilik iyidir!"** diye bağıran müthiş dizi. İzlediğim onlarca K-Dramanın içinde tartışmasız en iyilerime girmiştir.
 

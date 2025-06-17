@@ -8,6 +8,7 @@ import {
   Film,
   ListOrdered,
 } from "lucide-react";
+import Image from "./Image";
 
 const Sidebar = ({ isTypeReview, sideBarDatas }) => {
   return (
@@ -16,7 +17,7 @@ const Sidebar = ({ isTypeReview, sideBarDatas }) => {
       {isTypeReview && (
         <div className="relative group">
           <div className="bg-white p-4 rounded-xl shadow-lg transform rotate-1 hover:rotate-0 transition-transform duration-300">
-            <img
+            <Image
               src={isTypeReview}
               alt="polaroid-image"
               className="w-full rounded-lg"
@@ -89,7 +90,7 @@ const Sidebar = ({ isTypeReview, sideBarDatas }) => {
               className="group flex flex-col lg:flex-row gap-3 items-center bg-gradient-to-br from-white to-gray-50 rounded-xl border hover:border-darky border-gray-100  hover:shadow-xl transition-all duration-300 p-3 hover:-translate-y-1"
             >
               <div className="relative overflow-hidden rounded-lg lg:w-20 lg:h-20 w-full h-24 flex-shrink-0">
-                <img
+                <Image
                   src={review.data.cover}
                   alt={`kapak görseli : ${review.data.dramaTitle}`}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"

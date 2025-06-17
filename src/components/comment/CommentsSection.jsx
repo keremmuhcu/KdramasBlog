@@ -1,10 +1,10 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Field, Form, Formik } from "formik";
 import * as Yup from "yup";
 import { useParams } from "react-router";
 
 // API URL'leri
-const API_BASE = 'http://localhost/projects/comments-api/api';
+const API_BASE = 'https://kdramalarim.com/api';
 
 // Tarih formatlama fonksiyonu
 const formatDate = (dateString) => {

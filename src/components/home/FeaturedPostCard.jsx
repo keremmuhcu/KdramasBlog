@@ -1,5 +1,6 @@
 import { Link } from "react-router"; // İstendiği gibi bırakıldı
 import { Clock } from "lucide-react";
+import Image from "../Image";
 
 // FeaturedPostCard, tek bir öne çıkan içerik kartını render eder.
 // Stiller doğrudan bu bileşende yer alıyor.
@@ -12,7 +13,7 @@ const FeaturedPostCard = ({ item }) => {
     >
       <article className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-shadow duration-300 h-full flex flex-col">
         <div className="relative h-40 overflow-hidden">
-          <img
+          <Image
             src={item.data.cover}
             alt={item.data.title}
             className="w-full h-full object-fill group-hover:scale-105 transition-transform duration-300"

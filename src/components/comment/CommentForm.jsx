@@ -16,7 +16,7 @@ const CommentForm = () => {
       formData.append("email", values.email);
       formData.append("comment_text", values.comment);
       const res = await axios.post(
-        "http://localhost/projects/comments-api/api/submit_user_comment.php",
+        "https://kdramalarim.com/api/submit_user_comment.php",
         formData
       );
       return res.data;
