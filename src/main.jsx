@@ -1,7 +1,7 @@
 //main.jsx
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { createBrowserRouter, RouterProvider } from 'react-router'
+import { createBrowserRouter, Navigate, RouterProvider } from 'react-router'
 import MainLayout from './layouts/MainLayout'
 import HomePage from './pages/HomePage'
 import BlogPage from './pages/BlogPage'
@@ -60,6 +60,10 @@ const router = createBrowserRouter([
                 element: <AboutPage />,
                 //element: <SingleListPage />,
             },
+            {
+                path : '*',
+                element: <Navigate to="/" />,
+            }
         ],
     },
 ])

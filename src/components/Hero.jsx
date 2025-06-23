@@ -7,7 +7,7 @@ const Hero = () => {
         alt="hero-cover-image"
         className="object-fill md:object-cover w-full h-full rounded-xl transition-transform duration-300 group-hover:scale-105" // object-cover daha iyi olabilir, scale eklendi
       /> */}
-      <Image className={"object-fill md:object-cover w-full h-full rounded-xl transition-transform duration-300 group-hover:scale-105"} src="hero.png"/>
+      <Image className={"object-fill md:object-cover w-full h-full rounded-xl transition-transform duration-300 group-hover:scale-105"} src="hero.png" alt="K-Dramalar Nedir? Kapak Görseli"/>
       <div className="hidden lg:block absolute inset-0 bg-black opacity-0 group-hover:opacity-60 transition-opacity duration-300 rounded-xl z-10"></div>
 
       <h1
