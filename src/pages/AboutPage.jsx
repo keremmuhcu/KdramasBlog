@@ -16,27 +16,7 @@ const AboutPage = () => {
             dilediğince K-Drama izleyebilen yeni mezun bir bilgisayar
             mühendisiyim.
           </p>
-          <p>
-            Bu projeyi hem kodlama pratiği yapmak hem de artık unutulmaya yüz
-            tutmuş blog kültürünü yaşatmak amacıyla geliştirdim. Normalde
-            inceleme ve yorumlarımı{" "}
-            {
-              <span className="text-[#81c14b] font-semibold hover:underline">
-                <a
-                  href="https://eksisozluk.com/biri/pennywise61"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  ekşi sözlük
-                </a>
-              </span>
-            }
-            'te yazıyordum fakat orada çok dağınık gözüktüğünden böyle bir site
-            yapma ihtiyacı hissettim. Ayrıca var olan ve pek çok etkileşim almış
-            olan K-Drama sever içerik üreticilerinin siteleri tasarım açısından
-            hiç güzel gözükmedi. Yani "Bir de böylesi var, bakın!" düşüncesi de
-            etkili oldu.
-          </p>
+          
 
           <p>
             İncelemeler, diziyi izlemiş olanlar içindir. Baştan aşağı <strong>spoiler</strong> içerir. Çoğunlukla dizinin konusu, özeti gibi bilgiler yer almaz. Yazılar dağınık, yetersiz ve kısa olabilir. Amacım kendi kafamı boşaltmak yani öncelikle kendim için yazıyorum.
